@@ -1,4 +1,6 @@
-export default {
+import type { Post, User } from '../types'
+
+const data: { users: User[], posts: Post[] } = {
   users: [
     {
       "id": 1,
@@ -834,3 +836,5 @@ export default {
     }
   ]
 }
+
+export default data
