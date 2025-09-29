@@ -69,8 +69,7 @@ const UserPicker = ({ users, selectedUser, onUserPick }: { users: User[], select
     selectedValue={`${selectedUser}`}
     onValueChange={(itemValue) => {
       onUserPick(parseInt(itemValue))
-    }
-    }>
+    }}>
     {users.map((user) => (
       <Picker.Item key={user.id} label={user.name} value={user.id} />
     ))}
